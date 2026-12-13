@@ -2,8 +2,6 @@
 
 I'm a cybersecurity student at Montclair State University. I learn by building: a home lab on a Raspberry Pi 5, small tools that automate the boring parts of security work, and desktop apps for AI coding agents.
 
-I'm looking for **Summer 2027 internships** in security, SOC, or networking in the NJ/NYC area.
-
 ### Tools I use
 
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black)
